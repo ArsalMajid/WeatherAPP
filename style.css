@@ -1,0 +1,94 @@
+/* Basic Reset and Setup */
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #74a892, #5a7d68); /* Pleasant gradient background */
+    color: #333; /* Default text color */
+}
+
+/* Container Styling */
+#container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Soft shadow for depth */
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+/* Input Field */
+#cityInput {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+#cityInput:focus {
+    border-color: #4CAF50; /* Highlight on focus */
+    outline: none;
+}
+
+/* Search Button */
+#searchBtn {
+    background-color: #4CAF50; /* Green color */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+#searchBtn:hover {
+    background-color: #45a049;
+}
+
+#searchBtn:active {
+    transform: scale(0.98);
+}
+
+/* Weather Result Area */
+#weatherResult {
+    margin-top: 30px;
+    padding: 20px;
+    border-top: 1px solid #eee;
+    text-align: left;
+    min-height: 100px; /* Ensures the area is visible even when empty */
+}
+
+#weatherResult h3 {
+    color: #4CAF50;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 24px;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 5px;
+}
+
+#weatherResult p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 15px 0;
+    color: #555;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+#weatherResult p span {
+    font-weight: bold;
+    color: #333;
+}
